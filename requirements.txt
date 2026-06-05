@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+docling
+ollama
+pydantic-settings
+sqlalchemy
+streamlit
+requests
+python-dotenv
